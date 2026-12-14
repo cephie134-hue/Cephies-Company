@@ -1,28 +1,44 @@
 # Cephies Company
 
-More places to land, new gear to bring, and a fresh mix of scrap and threats for your crew. A modpack for **Lethal Company v81**.
+A 24-moon expansion for **Lethal Company v81**. Plan a route with your crew, bring home what you can carry and decide how much to risk on the next trip.
 
-**[Download the modpack](https://github.com/cephie134-hue/Cephies-Company/releases/latest)** &nbsp;|&nbsp; [Install guide](#install)
+**[Download 0.1.89](https://github.com/cephie134-hue/Cephies-Company/releases/tag/v0.1.89)** · [Install](#install) · [What's new](#whats-new) · [Upgrade and rollback](#upgrade-and-rollback)
 
 ![Cephies Company main menu with the moon Assurance in the background](assets/cephies-company-menu.png)
 
 ## Install
 
-Use r2modman and download both files from the current release. [Get r2modman](https://github.com/ebkr/r2modmanPlus/releases/latest)
+Use [r2modman](https://github.com/ebkr/r2modmanPlus/releases/latest) and download **both files**. Leave them compressed.
 
 | Download | What it installs |
 | --- | --- |
-| [Cephies Company profile (.r2z)](https://github.com/cephie134-hue/Cephies-Company/releases/download/v0.1.88/Cephies-Company-0.1.88.r2z) | The 82 community mods and the pack settings |
-| [Cephies Company Core (.zip)](https://github.com/cephie134-hue/Cephies-Company/releases/download/v0.1.88/cephie-CephiesCompanyCore-0.1.88.zip) | Custom Cephies equipment, gameplay, and assets |
+| [Cephies Company profile (.r2z)](https://github.com/cephie134-hue/Cephies-Company/releases/download/v0.1.89/Cephies-Company-0.1.89.r2z) | 81 community packages and the pack settings |
+| [Cephies Company Core (.zip)](https://github.com/cephie134-hue/Cephies-Company/releases/download/v0.1.89/cephie-CephiesCompanyCore-0.1.89.zip) | Custom equipment, moon balance, gameplay fixes and assets |
 
-1. In r2modman, select **Lethal Company**, then **Import profile** > **From file**. Choose the `.r2z`.
-2. Open that profile and choose **Settings** > **Import local mod**. Select the **Core ZIP** and confirm.
-3. Make sure **CephiesCompanyCore** is enabled under **Installed**, then choose **Start modded**.
+1. Select **Lethal Company** in r2modman. Choose **Import profile → From file**, pick the `.r2z` and give the new profile a distinct name.
+2. Open the new profile. Choose **Settings → Import local mod** and select the **Core ZIP**. Profile import alone skips the custom DLLs.
+3. Under **Installed**, check for **82 enabled packages** including **CephiesCompanyCore 0.1.89**. Cephies Addons is included. Installing it separately would load it twice.
+4. Choose **Start modded** and try a spare save first. Everyone in the lobby should use v81 and the same two files. Leave the supplied versions in place.
 
-For multiplayer, everyone should use **Lethal Company v81** and the same Cephies Company release.
+GitHub's automatic source downloads contain this guide and its image. Use the two linked release downloads to play.
 
-**Already imported 0.1.87?** Start at step 2 with your existing profile to keep its community mods and settings.
+## What's new
+
+- **Earlier encounters.** Attenuation gets earlier indoor and outdoor spawns. Fray gets busier between the opening threat and nightfall. Butlers start earlier at Enid.
+- **Different enemy mixes.** Expect more Hoarding Bugs at Collateral, a slightly higher Jester chance on Iveron, and fewer Barbers with more Coil-Heads and Jesters on Ascension.
+- **More salvage.** Assurance returns to 13–15 regular rolls. Collateral, Iveron, Fray, Deluge, Volition and Incineration gain scrap. Ascension and Divide favor valuable pieces that are easier to bring back.
+- **Better placement.** Bunker, Storehouse, Drains and Substation can place more of the loot they roll. Items have more space on shared Storehouse hallway spots.
+- **Ship and equipment fixes.** Changes cover late-join prices, saved photographs, depleted tools, Company storage, lightning during departure and sound after landing.
+- **A lighter install.** The pack drops an unused icon extension. File logging stays available and the default setup avoids extra database logging and texture resizing.
+
+Use `INFO COMPANY` at the terminal to check how much scrap you need to sell. Use `WEATHER FORECAST` to check the current destination. The full Imperium development profile has an extra network object. Use matching play profiles for ordinary multiplayer.
+
+## Upgrade and rollback
+
+Keep the old profile until the whole crew has tested the new one. **Import both files into a fresh profile** even if you already have 0.1.88. This update also changes the community package list and settings.
+
+Profiles share the game's saves. With the game closed, back up the full `%USERPROFILE%\AppData\LocalLow\ZeekerssRBLX\Lethal Company` folder, including companion files for photos. To roll back, select your previous profile and use the corresponding backup if needed. The [previous downloads](https://github.com/cephie134-hue/Cephies-Company/releases/tag/v0.1.88) remain available.
 
 ## Credits
 
-Pack and original add-ons by **cephie**. r2modman downloads the community mods from their original Thunderstore listings. Full credits are included with the pack.
+Pack and original add-ons by **cephie**. r2modman downloads community mods from their original Thunderstore listings. Full credits are included with the pack.
